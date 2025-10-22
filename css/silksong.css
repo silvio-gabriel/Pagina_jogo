@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    font-family: 'Nunito Sans', sans-serif;
+
+}
+
+.cont-inicio {
+    background: url(../img/image.png);
+    background-size: contain;
+    height: 100dvh;
+    align-items: center;
+    display: flex;
+
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+
+}
+
+.nav-top {
+    height: 10dvh;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+}
+
+.nav-top ul {
+    gap: 15px;
+    display: flex;
+    margin-left: 8%;
+}
+
+.link-meio {
+
+    text-decoration: none;
+    color: white;
+    font-size: 1.4rem;
+
+}
+
+
+.nav-top button {
+    padding: 1.5dvh;
+    width: 125px;
+    margin: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.link-btn {
+    color: black;
+    text-decoration: none;
+}
+
+.trailer {
+    margin-top: 10dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+}
+
+
+.trailer p {
+    width: 50%;
+    color: white;
+    padding-top: 50px;
+    text-align: center;
+    font-size: 1rem;
+}
+
+
+
+.cont-images {
+    margin-top: 15dvh;
+}
+
+.cont-images img {
+    width: 800px;
+    height: auto;
+}
+
+.img-01,
+.img-03 {
+    padding-left: 2dvw;
+}
+
+.img-02 {
+    padding: 50px;
+    justify-content: right;
+    display: flex;
+    padding-right: 5dvw;
+}
+
+.div-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10dvh;
+}
+
+.cont-images h1 {
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+}

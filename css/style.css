@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #b1b1b1;
+
+}
+
+/*MENU DO TOPO*/
+.nav-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #2c2929;
+    height: 12dvh;
+}
+
+.nav-topo button {
+    padding: 12px;
+    width: 8dvw;
+    border-radius: 10px;
+}
+
+.nav-topo img {
+    height: auto;
+    width: 5dvw;
+}
+
+.nav-topo ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-topo a {
+    text-decoration: none;
+    color: white;
+}
+
+
+/*VIDEO SUPERIOR*/
+.video-gif {
+    max-width: fit-content;
+    height: auto;
+}
+
+.video-gif img {
+    background-color: black;
+    width: 100dvw;
+    height: 80dvh;
+}
+
+/*texto descrição*/
+.about-text {
+    align-items: center;
+}

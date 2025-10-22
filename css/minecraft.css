@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: rgb(58, 58, 59);
+}
+
+.top-buttons {
+  justify-content: space-between;
+  display: flex;
+  height: 80px;
+  align-items: center;
+  background-color: rgb(0, 0, 0);
+}
+
+.top-buttons button {
+  border-color: rgb(255, 255, 255);
+  padding: 10px;
+  margin: 20px;
+  height: 45px;
+  width: 100px;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: white;
+  color: black;
+  
+}
+
+.top-buttons button a {
+  color: black;
+}
+
+
+
+.top-buttons ul {
+  padding-right: 75px;
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+
+.top-buttons li {
+  color: aliceblue;
+}
+
+.top-buttons a {
+  color: white;
+  text-decoration: none;
+}
+
+.div-pai {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  height: 100dvh;
+}
+
+
+.btn2 {
+  border-color: rgb(32, 138, 6);
+  margin: 30px;
+  padding: 16px;
+  width: 230px;
+  border-radius: 15px;
+  padding-left: 25px;
+  cursor: pointer;
+  background-color: rgb(27, 255, 73);
+  color: rgb(0, 0, 0);
+}
+
+.video {
+  border-radius: 10px;
+}
+
+.div2 {
+  height: auto;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}
+
+.text2 {
+  color: rgb(255, 255, 255);
+  border-radius: 25px;
+  background-color: rgb(46, 45, 45);
+  margin-bottom: 80px;
+  border: 1px rgb(2, 255, 74) solid;
+  align-items: center;
+  display: flex;
+  width: 65dvw;
+}
+
+
+.text2 p {
+  font-size: large;
+  margin: 20px;
+}
+
+.mine {
+  border-radius: 10px;
+  width: 60dvw;
+}
+
+.container-imagem {
+  margin-bottom: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
